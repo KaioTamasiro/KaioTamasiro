@@ -25,9 +25,12 @@ Currently, I'm focused on learning **web development**, **object-oriented progra
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![C%23](https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=csharp)
 
+### Game Development
+![GDScript](https://img.shields.io/badge/GDScript-478CBF?style=for-the-badge&logo=godotengine&logoColor=white)
+
 ---
 
-## 🌐 Socials
+### 🌐 Socials
 
 <p align="left">
   <a href="https://www.linkedin.com/in/kaio-tamasiro-886742454/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
@@ -44,4 +47,3 @@ Currently, I'm focused on learning **web development**, **object-oriented progra
 - 🎯 Become a Software Developer
 
 > *"Every project is an opportunity to learn something new and become a better developer."*
-
