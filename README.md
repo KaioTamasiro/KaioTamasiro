@@ -4,7 +4,6 @@
 🎓 Computer Technician | Future Software Development Student (ADS)  
 🇧🇷 Brazil
 
-md
 I'm constantly learning **software development**, strengthening my **problem-solving** skills, and improving my programming abilities.
 
 Currently, I'm focused on learning **web development**, **object-oriented programming**, and building projects that strengthen my portfolio while expanding my knowledge.
