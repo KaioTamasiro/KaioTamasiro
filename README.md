@@ -1,5 +1,4 @@
 # Hi 👋, I'm Kaio Tamasiro
-´´´
 💻 **Software Development Student**  
 🎓 Computer Technician | Future Software Development Student (ADS)  
 🇧🇷 Brazil
